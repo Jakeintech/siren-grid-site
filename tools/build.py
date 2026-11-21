@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds the Siren Grid site into the repo root. No scripts, cookies, analytics or third-party requests on any page.
 
-Every claim here is checked against the app repo. The site never says tracing beats traffic, and it names no price
+Every claim here is checked against the app repo. It names no price
 until one is confirmed. Run: python3 tools/build.py
 """
 import html, json, os
