@@ -27,7 +27,7 @@ def head(title, desc, path, extra=""):
 <meta name="description" content="{d}">
 <meta name="theme-color" content="#141A26">
 <meta name="color-scheme" content="dark">
-<!-- AFTER RELEASE: <meta name="apple-itunes-app" content="app-id=APP_ID"> on every page -->
+<meta name="apple-itunes-app" content="app-id=6837603218">
 <link rel="canonical" href="{url}">
 <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -91,10 +91,10 @@ FEATURES = [
 def index():
     feats = "".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a, b in FEATURES)
     ld = f'<script type="application/ld+json">{json.dumps(LD)}</script>\n'
-    return head("Siren Grid: a dispatch city builder for iPhone and iPad", TAG + " Coming soon.", "", ld) + f"""<main id="main">
+    return head("Siren Grid: a dispatch city builder for iPhone and iPad", TAG + " On the App Store.", "", ld) + f"""<main id="main">
 <section class="hero"><div class="wrap">
   <div class="pitch">
-    <p class="badge">Coming soon to the App Store</p>
+    <p class="badge"><a href="https://apps.apple.com/app/id6837603218">Download on the App Store</a></p>
     <h1>Trace the route. Send help.</h1>
     <p class="lede">A small city is growing, and you run its emergency services. Lay the roads, choose where the stations go, and draw each crew to the call.</p>
     <p class="meta">iPhone and iPad &middot; No ads &middot; No in-app purchases &middot; No data collected</p>
@@ -180,7 +180,7 @@ SUPPORT = "<h1>Support</h1><p class=\"lede\">Stuck? Most answers are here. If no
 PRESS = f"""<h1>Press kit</h1><p class="lede">Siren Grid is a dispatch city builder for iPhone and iPad from Denvered. You lay the roads, choose where the stations go, and trace each crew to the call while a small fictional city grows around you.</p>
 <h2>Fact sheet</h2><dl class="facts">
 <div><dt>Developer</dt><dd>Denvered</dd></div><div><dt>Platforms</dt><dd>iPhone and iPad, iOS 18 or later</dd></div>
-<div><dt>Release</dt><dd>Coming soon</dd></div><div><dt>Genre</dt><dd>Strategy, simulation</dd></div>
+<div><dt>Release</dt><dd>November 21, 2026, <a href="https://apps.apple.com/app/id6837603218">App Store</a></dd></div><div><dt>Genre</dt><dd>Strategy, simulation</dd></div>
 <div><dt>Modes</dt><dd>Free, Daily, Weekly</dd></div><div><dt>Content</dt><dd>3 cities, 10 achievements, 5 leaderboards</dd></div>
 <div><dt>Business model</dt><dd>No ads, no in-app purchases</dd></div><div><dt>Privacy</dt><dd>No data collected</dd></div></dl>
 <h2>Screenshots</h2><div class="gallery">{"".join(f'<a href="assets/img/shots/{i:02d}.webp"><img src="assets/img/shots/{i:02d}.webp" width="660" height="1434" loading="lazy" alt="Siren Grid screenshot {i}"></a>' for i in range(1, 7))}</div>
