@@ -79,11 +79,11 @@ LD = {
 }
 
 FEATURES = [
-    ("Three cities", "Harbourtown on the water, snowy Northvale, and Sunset Mesa, split by a canyon. Help 50 people to open the second, 100 for the third."),
+    ("Three cities", "Harbourtown on the water, snowy Northvale, and Sunset Mesa, split by a canyon. Help 50 people in one run to open the second, 100 for the third."),
     ("Big calls", "A tower fire takes two engines and a patrol car at once. Fires spread if you leave them."),
     ("The Prankster", "A harmless troublemaker sets off false alarms and opens hydrants. Tap him to send a patrol car after him."),
     ("Sunday offers", "Pick one each week: more road, a new unit, a new station, a helipad, or standing orders."),
-    ("Daily and Weekly", "One Daily city with one scored attempt. A Weekly rule change: No Bridges, Double Tiles Half Units, or the Night Shift."),
+    ("Daily and Weekly", "One Daily city with one scored attempt. A Weekly city with a twist: No Bridges or Double Tiles Half Units change the rules, and every third week is the Night Shift, played in the dark."),
     ("Made for everyone", "VoiceOver labels, a list of open calls that sends the nearest unit, Reduce Motion, and day and night themes."),
 ]
 
@@ -164,12 +164,12 @@ TERMS = f"""<h1>Terms of Service</h1><p class="eff">Effective {DATE}</p>
 <h2>15. Contact</h2><p>Denvered<br><a href="mailto:{MAIL}">{MAIL}</a></p>"""
 
 FAQ = [
-    ("How do I send a unit to a call?", "Drag from a station or a moving unit to the call, through the streets you want it to take. Drop on a busy unit to queue its next job."),
+    ("How do I send a unit to a call?", "Drag from a station or a moving unit to the call, through the streets you want it to take. Drag from a unit that is already on a job to give it its next call; it goes there when it is free."),
     ("How do I build road?", "Drag across the ground. Corners curve on their own. Swipe a house to turn its driveway. The Erase tool gives road back."),
     ("Why did my run end?", "A run ends when a building waits too long for help. Connect it by road and get the right unit there sooner next time."),
     ("How do I open the other cities?", "Help 50 people in a run to open Northvale, and 100 to open Sunset Mesa."),
-    ("What are Daily and Weekly?", "Daily is one city for the day with one scored attempt, then practice runs. Weekly changes a rule for the week. Both are on the Choose a city screen."),
-    ("How do I catch the Prankster?", "Tap him to send the nearest free patrol car. Connect the jail so he stays locked up for longer."),
+    ("What are Daily and Weekly?", "Daily is one city for the day with one scored attempt, then practice runs. Weekly is one city for the week with a twist: No Bridges, Double Tiles Half Units, or the Night Shift, played in the dark. Both are on the Choose a city screen."),
+    ("How do I catch the Prankster?", "Tap him to send the nearest free patrol car. Once caught, he spends a while in jail."),
     ("Can I play with VoiceOver?", "Yes. With VoiceOver on, an Open calls button lists every call with Send nearest, so no tracing is needed."),
     ("Do I need Game Center?", "No. It adds leaderboards and achievements, and the game plays the same without it."),
     ("Does the game collect my data?", 'No. See the <a href="privacy-policy.html">Privacy Policy</a>.'),
